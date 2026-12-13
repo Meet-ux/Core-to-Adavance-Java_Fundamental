@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    color: white;
+    background-color: red;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical center */
+    align-items: center;       /* horizontal center */
+    height: 100vh;             /* full screen height */
+}
